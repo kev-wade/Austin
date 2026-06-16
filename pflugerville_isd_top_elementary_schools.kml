@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Top-rated elementary schools - Pflugerville ISD</name>
+  <Style id="schoolPin">
+    <IconStyle>
+      <color>ff39a039</color>
+      <scale>1.0</scale>
+      <Icon>
+        <href>http://maps.google.com/mapfiles/kml/shapes/schools.png</href>
+      </Icon>
+    </IconStyle>
+  </Style>
+  <Placemark>
+    <name>Murchison Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Pflugerville ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A-</value>
+      </Data>
+      <Data name="Address">
+        <value>2215 Kelly Ln, Pflugerville, TX 78660</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.5869299,30.4671029,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Highland Park Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Pflugerville ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A-</value>
+      </Data>
+      <Data name="Address">
+        <value>428 Kingston Lacy Blvd, Pflugerville, TX 78660</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.6145912,30.4779919,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Rowe Lane Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Pflugerville ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A-</value>
+      </Data>
+      <Data name="Address">
+        <value>3112 Speidel Dr, Pflugerville, TX 78660</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.5625638,30.4775461,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Jessica Carpenter Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Pflugerville ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A-</value>
+      </Data>
+      <Data name="Address">
+        <value>5100 Pleasanton Pkwy, Pflugerville, TX 78660</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.568637,30.425718,0</coordinates>
+    </Point>
+  </Placemark>
+</Document>
+</kml>

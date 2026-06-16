@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Top-rated elementary schools - Hays CISD</name>
+  <Style id="schoolPin">
+    <IconStyle>
+      <color>ff3357e8</color>
+      <scale>1.0</scale>
+      <Icon>
+        <href>http://maps.google.com/mapfiles/kml/shapes/schools.png</href>
+      </Icon>
+    </IconStyle>
+  </Style>
+  <Placemark>
+    <name>Elm Grove Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Hays CISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A-</value>
+      </Data>
+      <Data name="Address">
+        <value>801 Farm to Market 1626, Buda, TX 78610</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.8733413,30.0892156,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Carpenter Hill Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Hays CISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A-</value>
+      </Data>
+      <Data name="Address">
+        <value>4410 Ranch to Market Rd 967, Buda, TX 78610</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.8967387,30.0970451,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Laura B. Negley Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Hays CISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche B+</value>
+      </Data>
+      <Data name="Address">
+        <value>5940 McNaughton, Kyle, TX 78640</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.8836979,30.0111812,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Buda Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Hays CISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche B+</value>
+      </Data>
+      <Data name="Address">
+        <value>1060 Old San Antonio Rd, Buda, TX 78610</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.8206157,30.094863,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Ralph Pfluger Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Hays CISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche B+</value>
+      </Data>
+      <Data name="Address">
+        <value>4951 Marsh Ln, Buda, TX 78610</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.8231089,30.0394789,0</coordinates>
+    </Point>
+  </Placemark>
+</Document>
+</kml>

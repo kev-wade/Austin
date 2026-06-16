@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Top-rated elementary schools - Austin metro</name>
+  <Style id="schoolPin">
+    <IconStyle>
+      <color>ff1d9e75</color>
+      <scale>1.0</scale>
+      <Icon>
+        <href>http://maps.google.com/mapfiles/kml/shapes/schools.png</href>
+      </Icon>
+    </IconStyle>
+  </Style>
+  <Placemark>
+    <name>Eanes Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Eanes ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A+</value>
+      </Data>
+      <Data name="Address">
+        <value>4101 Bee Caves Rd, West Lake Hills, TX 78746</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.811151,30.28302,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Cedar Creek Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Eanes ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A+</value>
+      </Data>
+      <Data name="Address">
+        <value>3301 Pinnacle Rd, Austin, TX 78746</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.8065453,30.2688675,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Barton Creek Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Eanes ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A+ / GS 10</value>
+      </Data>
+      <Data name="Address">
+        <value>1314 Patterson Rd, Austin, TX 78733</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.880825,30.3072557,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Bridge Point Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Eanes ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A+ / GS 10</value>
+      </Data>
+      <Data name="Address">
+        <value>6401 Cedar St, Austin, TX 78746</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.8061205,30.3391825,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Forest Trail Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Eanes ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A+ / GS 9</value>
+      </Data>
+      <Data name="Address">
+        <value>1203 S Capital of Texas Hwy, West Lake Hills, TX 78746</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.8198839,30.2811134,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Valley View Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Eanes ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A+</value>
+      </Data>
+      <Data name="Address">
+        <value>1201 S Capital of Texas Hwy, Austin, TX 78746</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.8210912,30.2826822,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Cactus Ranch Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Round Rock ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A</value>
+      </Data>
+      <Data name="Address">
+        <value>2901 Goldenoak Cir, Round Rock, TX 78681</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.722377,30.5409521,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Chandler Oaks Elementary IB World School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Round Rock ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A</value>
+      </Data>
+      <Data name="Address">
+        <value>3800 Stone Oak Dr, Round Rock, TX 78681</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.7330232,30.5563938,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Patsy Sommer Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Round Rock ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A</value>
+      </Data>
+      <Data name="Address">
+        <value>16200 Avery Ranch Blvd, Austin, TX 78717</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.7519157,30.5045686,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Spicewood Elementary IB World School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Round Rock ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A</value>
+      </Data>
+      <Data name="Address">
+        <value>11601 Olson Dr, Austin, TX 78750</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.8042278,30.4450525,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Linda Herrington Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Round Rock ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A / GS 9</value>
+      </Data>
+      <Data name="Address">
+        <value>2850 Paloma Lake Blvd, Round Rock, TX 78665</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.6229943,30.5558017,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Laurel Mountain Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Round Rock ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A</value>
+      </Data>
+      <Data name="Address">
+        <value>10111 D-K Ranch Rd, Austin, TX 78759</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.7808551,30.4135323,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Canyon Creek Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Round Rock ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A</value>
+      </Data>
+      <Data name="Address">
+        <value>10210 Ember Glen Dr, Austin, TX 78726</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.8242446,30.4366032,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Elsa England Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Round Rock ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A</value>
+      </Data>
+      <Data name="Address">
+        <value>8801 Pearson Ranch Rd, Austin, TX 78717</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.7507084,30.4937566,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Great Oaks Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Round Rock ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A</value>
+      </Data>
+      <Data name="Address">
+        <value>16455 S Great Oaks Dr, Round Rock, TX 78681</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.7386026,30.495595,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>River Ridge Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Leander ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A</value>
+      </Data>
+      <Data name="Address">
+        <value>12900 Tierra Grande Trail, Austin, TX 78732</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.9162931,30.3461207,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Laura Welch Bush Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Leander ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A</value>
+      </Data>
+      <Data name="Address">
+        <value>12600 Country Trails Ln, Austin, TX 78732</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.9004145,30.3660623,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Rutledge Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Leander ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A</value>
+      </Data>
+      <Data name="Address">
+        <value>11501 Staked Plains Dr, Austin, TX 78717</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.7935031,30.4976482,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Bee Cave Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Lake Travis ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>GS 9</value>
+      </Data>
+      <Data name="Address">
+        <value>14300 Hamilton Pool Rd, Bee Cave, TX 78738</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.9687726,30.3086635,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Sycamore Springs Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Dripping Springs ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>Niche A</value>
+      </Data>
+      <Data name="Address">
+        <value>14451 Sawyer Ranch Rd, Austin, TX 78737</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-98.0010944,30.1778225,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Highland Park Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Austin ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>GS 9</value>
+      </Data>
+      <Data name="Address">
+        <value>4900 Fairview Dr, Austin, TX 78731</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.7600483,30.3306923,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Mathews Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Austin ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>GS 9</value>
+      </Data>
+      <Data name="Address">
+        <value>906 W Lynn St, Austin, TX 78703</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.7608973,30.2782568,0</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>Casis Elementary School</name>
+    <styleUrl>#schoolPin</styleUrl>
+    <ExtendedData>
+      <Data name="District">
+        <value>Austin ISD</value>
+      </Data>
+      <Data name="Rating">
+        <value>GS 9</value>
+      </Data>
+      <Data name="Address">
+        <value>2710 Exposition Blvd, Austin, TX 78703</value>
+      </Data>
+    </ExtendedData>
+    <Point>
+      <coordinates>-97.765049,30.304345,0</coordinates>
+    </Point>
+  </Placemark>
+</Document>
+</kml>
